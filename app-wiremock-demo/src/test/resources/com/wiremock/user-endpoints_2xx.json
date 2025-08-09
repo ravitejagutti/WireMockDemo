@@ -1,0 +1,84 @@
+[
+  {
+    "request": {
+      "method": "GET",
+      "urlPattern": "/api/user/.*",
+      "queryParameters": {
+        "status": {
+          "equalTo": "200"
+        }
+      }
+    },
+    "response": {
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "id": "123",
+        "name": "Test User",
+        "role": "Developer",
+        "message": "Welcome back to the system!"
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "GET",
+      "urlPattern": "/api/user/.*",
+      "queryParameters": {
+        "status": {
+          "equalTo": "201"
+        }
+      }
+    },
+    "response": {
+      "status": 201,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "id": "123",
+        "status": "created",
+        "message": "User successfully created on 2025-08-09"
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "GET",
+      "urlPattern": "/api/user/.*",
+      "queryParameters": {
+        "status": {
+          "equalTo": "202"
+        }
+      }
+    },
+    "response": {
+      "status": 202,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "id": "123",
+        "status": "pending",
+        "message": "Update request accepted, processing in progress."
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "GET",
+      "urlPattern": "/api/user/.*",
+      "queryParameters": {
+        "status": {
+          "equalTo": "204"
+        }
+      }
+    },
+    "response": {
+      "status": 204,
+      "body": ""
+    }
+  }
+]
